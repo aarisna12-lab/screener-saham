@@ -1,0 +1,21 @@
+name: Screener Breakout Otomatis
+on:
+  schedule:
+    - cron: '*/15 2-8 * * 1-5'
+  workflow_dispatch:
+jobs:
+  screening:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Run Breakout
+        env:
+          MODE: PAGI
+          TELE_TOKEN: ${{ secrets.TELE_TOKEN }}
+          TELE_CHAT_ID: ${{ secrets.TELE_CHAT_ID }}
+          N8N_WEBHOOK: ${{ secrets.N8N_WEBHOOK }}
+        run: python breakout.py
