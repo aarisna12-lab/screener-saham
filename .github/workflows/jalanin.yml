@@ -2,6 +2,9 @@ name: Screener Breakout Otomatis
 on:
   push:
     branches: [ main ]
+    paths:
+      - 'breakout.py'
+      - '.github/workflows/jalanin.yml'
   schedule:
     - cron: '*/15 2-8 * * 1-5'
   workflow_dispatch:
