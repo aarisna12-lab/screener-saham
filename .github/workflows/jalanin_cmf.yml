@@ -2,6 +2,9 @@ name: Screener CMF Otomatis
 on:
   push:
     branches: [ main ]
+    paths:
+      - 'cmf.py'
+      - '.github/workflows/jalanin_cmf.yml'
   schedule:
     - cron: '0 2-8 * * 1-5'
   workflow_dispatch:
