@@ -14,8 +14,8 @@ logging.getLogger("yfinance").setLevel(logging.CRITICAL)
 MODE = os.getenv("MODE", "PAGI")
 HARGA_MIN = 50   # <-- Harga minimal, sebelahan sama MAX
 HARGA_MAX = 1000 # <-- Harga maksimal, sebelahan sama MIN
-VALUE_MIN_M = 1
-CONFIRM_CANDLES = 3
+VALUE_MIN_M = 4
+CONFIRM_CANDLES = 2
 CMF_PERIOD = 20
 VALUE_MA_PERIOD = 10
 MIN_DATA_DAILY = 21
